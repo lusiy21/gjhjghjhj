@@ -1,12 +1,29 @@
-<?php
-require_once 'config.php';
-include 'header.php';
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RizeFly — Контакты</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="img/iconk.jpg">
+</head>
+<body>
 
-// Получаем сообщения из сессии
-$msg_sent = isset($_SESSION['msg_sent']) ? $_SESSION['msg_sent'] : '';
-$msg_error = isset($_SESSION['msg_error']) ? $_SESSION['msg_error'] : '';
-unset($_SESSION['msg_sent'], $_SESSION['msg_error']);
-?>
+<header class="site-header">
+    <div class="site-header-inner">
+        <div class="logo"><a href="index.html" class="logo-link"><img src="img/logo.svg" alt="RizeFly" class="logo-img"></a></div>
+        <nav class="navigation">
+            <a href="index.html" class="nav_link">ГЛАВНАЯ</a>
+            <a href="catalog.html" class="nav_link">КАТАЛОГ</a>
+            <a href="about.html" class="nav_link">О НАС</a>
+            <a href="contacts.html" class="nav_link">КОНТАКТЫ</a>
+            <a href="cart.html" class="nav_link">КОРЗИНА</a>
+            <a href="wishlist.html" class="nav_link">ИЗБРАННОЕ</a>
+            <a href="profile.html" class="nav_link">ПРОФИЛЬ</a>
+            <a href="login.html" class="nav_link">ВХОД</a>
+        </nav>
+    </div>
+</header>
 
 <section class="contacts-page">
     <div class="container">
@@ -52,20 +69,7 @@ unset($_SESSION['msg_sent'], $_SESSION['msg_error']);
                 <!-- ФОРМА ОБРАТНОЙ СВЯЗИ -->
                 <div class="contact-form">
                     <h3>Написать нам</h3>
-                    
-                    <?php if ($msg_sent): ?>
-                        <div class="msg-success">
-                            <?= htmlspecialchars($msg_sent) ?>
-                        </div>
-                    <?php endif; ?>
-                    
-                    <?php if ($msg_error): ?>
-                        <div class="msg-error">
-                            <?= htmlspecialchars($msg_error) ?>
-                        </div>
-                    <?php endif; ?>
-                    
-                    <form action="sendmessage.php" method="POST">
+                    <form onsubmit="alert('Сообщение отправлено! (демо)'); return false;">
                         <input type="text" name="name" placeholder="Ваше имя" required>
                         <input type="email" name="email" placeholder="Ваш Email" required>
                         <textarea name="message" rows="4" placeholder="Ваше сообщение" required></textarea>
@@ -99,4 +103,24 @@ unset($_SESSION['msg_sent'], $_SESSION['msg_error']);
     </div>
 </section>
 
-<?php include 'footer.php'; ?>
+<footer class="site-footer">
+    <div class="footer-overlay"></div>
+    <div class="site-footer-inner">
+        <div class="footer-grid">
+            <div class="footer-col"><h4>RizeFly</h4><p>Интернет-магазин мерча и аксессуаров по мотивам Dota 2.</p><p>Создан в память о Максиме Спокойниче (Spokoynich).</p></div>
+            <div class="footer-col"><h4>Навигация</h4><ul><li><a href="index.html">Главная</a></li><li><a href="catalog.html">Каталог</a></li><li><a href="about.html">О нас</a></li><li><a href="contacts.html">Контакты</a></li></ul></div>
+            <div class="footer-col"><h4>Покупателям</h4><ul><li><a href="cart.html">Корзина</a></li><li><a href="wishlist.html">Избранное</a></li><li><a href="login.html">Вход/Регистрация</a></li></ul></div>
+            <div class="footer-col"><h4>Контакты</h4><p><a href="tel:+78005553535">+7 (800) 555-35-35</a></p><p><a href="mailto:info@rizefly.ru">info@rizefly.ru</a></p><p>Discord: rizefly</p><p>Telegram: @rizefly</p><p>VK: vk.com/rizefly</p></div>
+        </div>
+        <div class="footer-bottom"><p>© 2026 RizeFly. Все права защищены.</p></div>
+    </div>
+</footer>
+
+<a href="#" class="scroll-top">↑</a>
+<script>
+    let b = document.querySelector('.scroll-top');
+    window.onscroll = () => { if (window.scrollY > 300) b.style.display='flex'; else b.style.display='none'; const h=document.querySelector('.site-header'); if(window.scrollY>50)h.classList.add('scrolled'); else h.classList.remove('scrolled'); };
+    b.onclick = () => { window.scrollTo({top:0,behavior:'smooth'}); return false; };
+</script>
+</body>
+</html>
