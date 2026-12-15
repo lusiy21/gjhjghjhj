@@ -1,0 +1,6 @@
+user-agent: *
+Disallow: /galery/
+Disallow: /admin/
+Allow: /
+
+Sitemap: https://lusiy21.github.io/gjhjghjhj/sitemap.xml
