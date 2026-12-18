@@ -1,6 +1,7 @@
 user-agent: *
-Disallow: /galery/
+Allow: /gallery/
 Disallow: /admin/
 Allow: /
 
 Sitemap: https://lusiy21.github.io/gjhjghjhj/sitemap.xml
+Sitemap: https://lusiy21.github.io/gjhjghjhj/sitemapimages.xml
