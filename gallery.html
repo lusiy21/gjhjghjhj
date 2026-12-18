@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерея — зип-худи и мерч RizeFly</title>
+    <meta name="description" content="Галерея RizeFly: зип-худи с уникальным дизайном, футболки, фигурки и аксессуары. Фото товаров и коллекций.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="img/iconk.jpg">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lightbox2@2/dist/css/lightbox.min.css">
+
+    <!-- OpenGraph -->
+    <meta property="og:title" content="Галерея — RizeFly">
+    <meta property="og:description" content="Зип-худи, футболки и фигурки RizeFly — фото коллекций.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://lusiy21.github.io/gjhjghjhj/gallery.html">
+    <meta property="og:image" content="https://lusiy21.github.io/gjhjghjhj/img/zipspec.png">
+
+    <!-- Schema.org ImageGallery -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ImageGallery",
+      "name": "Галерея RizeFly",
+      "url": "https://lusiy21.github.io/gjhjghjhj/gallery.html",
+      "image": [
+        "https://lusiy21.github.io/gjhjghjhj/img/zipspec.png",
+        "https://lusiy21.github.io/gjhjghjhj/img/zipenigm.png",
+        "https://lusiy21.github.io/gjhjghjhj/img/zipmorph.png",
+        "https://lusiy21.github.io/gjhjghjhj/img/zipnever.png",
+        "https://lusiy21.github.io/gjhjghjhj/img/zipint.png",
+        "https://lusiy21.github.io/gjhjghjhj/img/footrub1.jpg",
+        "https://lusiy21.github.io/gjhjghjhj/img/csv1.png",
+        "https://lusiy21.github.io/gjhjghjhj/img/mana1.jpg",
+        "https://lusiy21.github.io/gjhjghjhj/img/pa.jpg",
+        "https://lusiy21.github.io/gjhjghjhj/img/void.jpg",
+        "https://lusiy21.github.io/gjhjghjhj/img/am.jpg",
+        "https://lusiy21.github.io/gjhjghjhj/img/jugg.jpg",
+        "https://lusiy21.github.io/gjhjghjhj/img/axe.jpg",
+        "https://lusiy21.github.io/gjhjghjhj/img/luna.jpg",
+        "https://lusiy21.github.io/gjhjghjhj/img/keycap.jpg"
+      ]
+    }
+    </script>
+
+    <style>
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 240px;
+            object-fit: cover;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: transform .25s, box-shadow .25s;
+            display: block;
+        }
+        .gallery-item img:hover {
+            transform: scale(1.03);
+            box-shadow: 0 0 20px rgba(255,255,255,0.25);
+        }
+        .gallery-caption {
+            margin-top: 8px;
+            font-size: 14px;
+            opacity: .8;
+            text-align: center;
+        }
+        .page-title {
+            text-align: center;
+            margin: 30px 0 10px;
+        }
+    </style>
+</head>
+<body>
+
+<header class="site-header">
+    <div class="site-header-inner">
+        <div class="logo"><a href="index.html" class="logo-link"><img src="img/logo.svg" alt="RizeFly" class="logo-img"></a></div>
+        <nav class="navigation">
+            <a href="index.html" class="nav_link">ГЛАВНАЯ</a>
+            <a href="catalog.html" class="nav_link">КАТАЛОГ</a>
+            <a href="about.html" class="nav_link">О НАС</a>
+            <a href="contacts.html" class="nav_link">КОНТАКТЫ</a>
+            <a href="cart.html" class="nav_link">КОРЗИНА</a>
+            <a href="wishlist.html" class="nav_link">ИЗБРАННОЕ</a>
+            <a href="profile.html" class="nav_link">ПРОФИЛЬ</a>
+            <a href="login.html" class="nav_link">ВХОД</a>
+        </nav>
+    </div>
+</header>
+
+<main class="main-content">
+    <h1 class="page-title">Галерея</h1>
+
+    <div class="gallery-grid">
+        <div class="gallery-item">
+            <a href="img/zipspec.png" data-lightbox="gallery" data-title="Зип-худи «Спектрал Фантом» — авторский принт">
+                <img src="img/zipspec.png" alt="Зип-худи Спектрал Фантом с принтом" title="Спектрал Фантом — зип-худи RizeFly">
+            </a>
+            <div class="gallery-caption">Зип-худи «Спектрал Фантом»</div>
+        </div>
+
+        <div class="gallery-item">
+            <a href="img/zipenigm.png" data-lightbox="gallery" data-title="Зип-худи «Энигма» — тёмный дизайн">
+                <img src="img/zipenigm.png" alt="Зип-худи Энигма с принтом" title="Энигма — зип-худи RizeFly">
+            </a>
+            <div class="gallery-caption">Зип-худи «Энигма»</div>
+        </div>
+
+        <div class="gallery-item">
+            <a href="img/zipmorph.png" data-lightbox="gallery" data-title="Зип-худи «Эзериал Морф» — лимитированная серия">
+                <img src="img/zipmorph.png" alt="Зип-худи Эзериал Морф" title="Эзериал Морф — зип-худи RizeFly">
+            </a>
+            <div class="gallery-caption">Зип-худи «Эзериал Морф»</div>
+        </div>
+
+        <div class="gallery-item">
+            <a href="img/zipnever.png" data-lightbox="gallery" data-title="Зип-худи «Nevermore» — для фанатов Dota 2">
+                <img src="img/zipnever.png" alt="Зип-худи Nevermore с принтом" title="Nevermore — зип-худи RizeFly">
+            </a>
+            <div class="gallery-caption">Зип-худи «Nevermore»</div>
+        </div>
+
+        <div class="gallery-item">
+            <a href="img/zipint.png" data-lightbox="gallery" data-title="Зип-худи «The International» — турнирная серия">
+                <img src="img/zipint.png" alt="Зип-худи The International" title="The International — зип-худи RizeFly">
+            </a>
+            <div class="gallery-caption">Зип-худи «The International»</div>
+        </div>
+
+        <div class="gallery-item">
+            <a href="img/footrub1.jpg" data-lightbox="gallery" data-title="Футболка Rubik — яркий принт">
+                <img src="img/footrub1.jpg" alt="Футболка Rubik с принтом" title="Футболка Rubik — RizeFly">
+            </a>
+            <div class="gallery-caption">Футболка Rubik</div>
+        </div>
+
+        <div class="gallery-item">
+            <a href="img/csv1.png" data-lightbox="gallery" data-title="Футболка Morph — коллаборация с avice">
+                <img src="img/csv1.png" alt="Футболка Morph с принтом" title="Футболка Morph — RizeFly">
+            </a>
+            <div class="gallery-caption">Футболка Morph</div>
+        </div>
+
+        <div class="gallery-item">
+            <a href="img/mana1.jpg" data-lightbox="gallery" data-title="Футболка Mana Burn — классика">
+                <img src="img/mana1.jpg" alt="Футболка Mana Burn" title="Футболка Mana Burn — RizeFly">
+            </a>
+            <div class="gallery-caption">Футболка Mana Burn</div>
+        </div>
+
+        <div class="gallery-item">
+            <a href="img/pa.jpg" data-lightbox="gallery" data-title="Фигурка Phantom Assassin — коллекционная">
+                <img src="img/pa.jpg" alt="Фигурка Phantom Assassin" title="Phantom Assassin — фигурка RizeFly">
+            </a>
+            <div class="gallery-caption">Фигурка Phantom Assassin</div>
+        </div>
+
+        <div class="gallery-item">
+            <a href="img/void.jpg" data-lightbox="gallery" data-title="Фигурка Faceless Void — лимитированная">
+                <img src="img/void.jpg" alt="Фигурка Faceless Void" title="Faceless Void — фигурка RizeFly">
+            </a>
+            <div class="gallery-caption">Фигурка Faceless Void</div>
+        </div>
+
+        <div class="gallery-item">
+            <a href="img/am.jpg" data-lightbox="gallery" data-title="Фигурка Anti-Mage — коллекционная">
+                <img src="img/am.jpg" alt="Фигурка Anti-Mage" title="Anti-Mage — фигурка RizeFly">
+            </a>
+            <div class="gallery-caption">Фигурка Anti-Mage</div>
+        </div>
+
+        <div class="gallery-item">
+            <a href="img/jugg.jpg" data-lightbox="gallery" data-title="Фигурка Juggernaut — коллекционная">
+                <img src="img/jugg.jpg" alt="Фигурка Juggernaut" title="Juggernaut — фигурка RizeFly">
+            </a>
+            <div class="gallery-caption">Фигурка Juggernaut</div>
+        </div>
+
+        <div class="gallery-item">
+            <a href="img/axe.jpg" data-lightbox="gallery" data-title="Фигурка Axe — коллекционная">
+                <img src="img/axe.jpg" alt="Фигурка Axe" title="Axe — фигурка RizeFly">
+            </a>
+            <div class="gallery-caption">Фигурка Axe</div>
+        </div>
+
+        <div class="gallery-item">
+            <a href="img/luna.jpg" data-lightbox="gallery" data-title="Фигурка Luna — коллекционная">
+                <img src="img/luna.jpg" alt="Фигурка Luna" title="Luna — фигурка RizeFly">
+            </a>
+            <div class="gallery-caption">Фигурка Luna</div>
+        </div>
+
+        <div class="gallery-item">
+            <a href="img/keycap.jpg" data-lightbox="gallery" data-title="Custom Keycap — кастомная клавиша">
+                <img src="img/keycap.jpg" alt="Custom Keycap" title="Custom Keycap — аксессуар RizeFly">
+            </a>
+            <div class="gallery-caption">Custom Keycap</div>
+        </div>
+    </div>
+</main>
+
+<footer class="site-footer">
+    <div class="footer-overlay"></div>
+    <div class="site-footer-inner">
+        <div class="footer-grid">
+            <div class="footer-col"><h4>RizeFly</h4><p>Интернет-магазин мерча и аксессуаров по мотивам Dota 2.</p><p>Создан в память о Максиме Спокойниче (Spokoynich).</p></div>
+            <div class="footer-col"><h4>Навигация</h4><ul><li><a href="index.html">Главная</a></li><li><a href="catalog.html">Каталог</a></li><li><a href="about.html">О нас</a></li><li><a href="contacts.html">Контакты</a></li></ul></div>
+            <div class="footer-col"><h4>Покупателям</h4><ul><li><a href="cart.html">Корзина</a></li><li><a href="wishlist.html">Избранное</a></li><li><a href="login.html">Вход/Регистрация</a></li></ul></div>
+            <div class="footer-col"><h4>Контакты</h4><p><a href="tel:+78005553535">+7 (800) 555-35-35</a></p><p><a href="mailto:info@rizefly.ru">info@rizefly.ru</a></p></div>
+        </div>
+        <div class="footer-bottom"><p>© 2026 RizeFly. Все права защищены.</p></div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/lightbox2@2/dist/js/lightbox.min.js"></script>
+</body>
+</html>
